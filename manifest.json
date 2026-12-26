@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "gusmezomo.temperature",
+  "name": "Temperature",
+  "version": "1.1.0",
+  "author": "gusmezomo",
+  "description": "Shows the CPU temperature in the bar, and the SSD on hover.",
+  "kinds": ["bar-widget"],
+  "entryPoints": { "barWidget": "BarWidget.qml" },
+  "barWidget": {
+    "displayName": "Temperature",
+    "description": "Shows the CPU temperature in the bar, and the SSD on hover.",
+    "category": "System",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}

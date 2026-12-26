@@ -1,0 +1,5 @@
+{
+  "tooltip": "Temperatura da CPU: %1 °C",
+  "unavailable": "Sensor de temperatura não encontrado",
+  "tooltip.ssd": "CPU: %1 °C · SSD: %2 °C"
+}
